@@ -1,0 +1,5 @@
+Saya sedang belajar menggunakan Termux.
+Hari ini saya belajar perintah:
+1. mkdir (membuat folder)
+2. nano (mengedit file)
+3. ls (melihat daftar file)
